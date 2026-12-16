@@ -10,4 +10,4 @@ run_worker_first = true
 [[d1_databases]]
 binding = "DB"
 database_name = "bmt-express-guard"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "cfafff6a-f361-4a2d-bd6e-690362956537"
